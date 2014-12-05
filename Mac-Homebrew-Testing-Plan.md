@@ -9,7 +9,9 @@ sudo rm -rf /usr/local/bin/R
 ```
 
 ## install Hombrew
-`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+```
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 
 ## install RRO via private testing formula
 `brew install https://github.com/RevolutionAnalytics/RRO/blob/RRO-dev/OSX/homebrew/rro.rb`
