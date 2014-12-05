@@ -14,7 +14,9 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 ```
 
 ## install RRO via private testing formula
-`brew install https://github.com/RevolutionAnalytics/RRO/blob/RRO-dev/OSX/homebrew/rro.rb`
+```
+brew install https://github.com/RevolutionAnalytics/RRO/blob/RRO-dev/OSX/homebrew/rro.rb
+```
 
 ## launch RRO
 `/usr/local/bin/R`
