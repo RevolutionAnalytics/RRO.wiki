@@ -6,14 +6,12 @@
 This wiki is where we maintain living documents relevant to those who are interested in contributing code or feedback to RRO. 
 
 The official documentation is hosted on [mran.revolutionanalytics.com](http://mran.revolutionanalytics.com/open).
-
-
-### News:
 <hr>
+### News:
 http://mran.revolutionanalytics.com/news/
 
-### Next Release (8.0.1-beta)
 <hr>
+### Next Release (8.0.1-beta)
 ##### Known Issues (draft)
 
 (Upon tagging this release, move content to https://github.com/RevolutionAnalytics/RRO/releases/tag/v8.0.1-beta)
@@ -21,18 +19,18 @@ http://mran.revolutionanalytics.com/news/
 * ...
 * ...
 
-
-### Current Release (8.0.0-beta)
 <hr>
+### Current Release (8.0.0-beta)
 + [GitHub release page](https://github.com/RevolutionAnalytics/RRO/releases/tag/8.0-Beta)
 
 
-### Past Releases
 <hr>
+### Past Releases
 ##### None
 
-### Get Involved
 <hr>
+### Get Involved
 
+<hr>
 - Link --> Deprecation Policy (TBD)
 - Link --> Contribution Standards (TBD)
