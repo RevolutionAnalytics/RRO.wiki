@@ -1,6 +1,6 @@
 # RRO for Mac Homebrew testing plan
 
-## blow away any existing R's on your system
+## Remove any existing R's on your system
 ```
 sudo rm -rf /Library/Frameworks/R.framework
 sudo rm -rf /Library/Frameworks/RRO.framework
