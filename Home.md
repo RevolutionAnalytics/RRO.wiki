@@ -12,9 +12,9 @@ The official documentation is hosted on [mran.revolutionanalytics.com](http://mr
 <hr>
 http://mran.revolutionanalytics.com/news/
 
-### Next Release
+### Next Release (8.0.1-beta)
 <hr>
-#### 8.0.1-beta Known issues (draft)
+##### Known Issues (draft)
 
 (Upon tagging this release, move content to https://github.com/RevolutionAnalytics/RRO/releases/tag/v8.0.1-beta)
 
@@ -23,14 +23,16 @@ http://mran.revolutionanalytics.com/news/
 
 
 ### Current Release (8.0.0-beta)
+<hr>
 + [GitHub release page](https://github.com/RevolutionAnalytics/RRO/releases/tag/8.0-Beta)
 
 
 ### Past Releases
-+ None
+<hr>
+##### None
 
 ### Get Involved
+<hr>
 
 - Link --> Deprecation Policy (TBD)
 - Link --> Contribution Standards (TBD)
-
