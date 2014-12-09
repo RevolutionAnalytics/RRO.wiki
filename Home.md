@@ -17,7 +17,14 @@ http://mran.revolutionanalytics.com/news/
 
 (Upon tagging this release, move content to https://github.com/RevolutionAnalytics/RRO/releases/tag/v8.0.1-beta)
 
-* ...
+* The MKL linking issue remains when launching Revolution R Open.app (Issue #27):
+  - Include two frameworks
+    - RRO (with MKL)
+    - R (without MKL)
+  - /usr/bin/R links to RRO framework
+  - Runnng RStudio links to R app and RRO framework
+  - Running RGUI.app will get standard R framework
+* RevoBase not installed on Mac R.framework, so not available in R-app Gui on Mac
 * ...
 
 <hr>
