@@ -12,7 +12,8 @@ http://mran.revolutionanalytics.com/news/
 
 <hr>
 ### Next RRO Release (8.0.1-beta)
-##### Known Issues (draft)
+
+**Known Issues (draft)**
 
 (Upon tagging this release, move content to https://github.com/RevolutionAnalytics/RRO/releases/tag/v8.0.1-beta)
 
@@ -26,7 +27,7 @@ http://mran.revolutionanalytics.com/news/
 
 <hr>
 ### Past RRO Releases
-##### Not yet
+**None yet**
 
 <hr>
 ### Get Involved
