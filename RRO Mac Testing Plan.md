@@ -10,7 +10,7 @@ example:
 http://jenkins.mran.io:8080/view/RRO/view/RRO-8.0.1.beta/view/build-binaries/job/RRO-OSX-build-8.0.1.beta/26/  
 DO NOT click "Last successful artifact from the overview page". Always choose the actual build you want to test.
 
-Click on the .pkg artifact (the installer)
+Click on the URL for the .pkg artifact (the installer)
 
 **Chrome should now ask you where you want to download all files**
 
