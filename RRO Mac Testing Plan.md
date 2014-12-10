@@ -7,7 +7,7 @@ select, _"Ask me where to save each file before downloading"_
 ### Jenkins
 Now in Jenkins, make sure you click on **the actual build you want to test**:
 example:  
-http://jenkins.mran.io:8080/view/RRO/view/RRO-8.0.1.beta/view/build-binaries/job/RRO-OSX-build-8.0.1.beta/26/
+http://jenkins.mran.io:8080/view/RRO/view/RRO-8.0.1.beta/view/build-binaries/job/RRO-OSX-build-8.0.1.beta/26/  
 DO NOT click "Last successful artifact from the overview page". Always choose the actual build you want to test.
 
 Click on the .pkg artifact (the installer)
