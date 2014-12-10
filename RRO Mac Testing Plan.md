@@ -1,6 +1,6 @@
 ### Check Chrome Browser Settings
-Change your Google Chrome settings > Advanced Settings > Downloads
-select, _"Ask me where to save each file before downloading"_
+Change your Google Chrome settings > Advanced Settings > Downloads >
+select the check box, _"Ask me where to save each file before downloading"_
 
 ^^ The above is super important ^^
 
