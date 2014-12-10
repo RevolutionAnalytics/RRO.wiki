@@ -59,5 +59,5 @@ sudo rm /usr/bin/Rscript
 ### Run the installer
 In Finder, open up the build number directory you just created.
 `/Users/chris/Downloads/RRO/Mac/build-27`  
-Run the installer in the build directory:
+Double click on the installer as seen in the build directory you created:
 `RRO-8.0.1-Beta-OSX.pkg`
