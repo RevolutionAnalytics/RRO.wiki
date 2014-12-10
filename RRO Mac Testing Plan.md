@@ -19,10 +19,11 @@ In Advanced, under Downloads section, select _"clear auto-opening settings"_
 In Chrome create a new directory for each build of an installer you download, based on platform, Mac in this example:
 
 Example:
+```
 /Users/chris/Downloads/RRO
 /Users/chris/Downloads/RRO/Mac/build-27
 /Users/chris/Downloads/RRO/Mac/build-27/RRO-8.0.1-Beta-OSX.pkg
-
+```
 Note - the new Folder button is on the bottom left side of the pop up window in Chrome.
 
 After the .pkg installer download has completed move on the verifying the hash of the file.
