@@ -33,8 +33,11 @@ After the .pkg installer download has completed move on the verifying the hash o
 1. Open up a terminal window
 type in `shasum` and then press the space bar.
 
-2. Open up Finder to the correct RRO build number directory.
-With your mouse, drag the RRO installer .pkg file into the terminal window where you have just typed `shasum`. The terminal will auto complete the full path to the file. Now press enter in the terminal. The hash will compute, make a note of it in the directory:
+2. Open up Finder to the correct RRO build number directory.  
+With your mouse, drag the RRO installer .pkg file into the terminal window where you have just typed `shasum`.  
+The terminal will auto complete the full path to the file.  
+Now press enter in the terminal.  
+The hash will compute, make a note of it in the directory:
 e.g.  
 `shasum /Users/chris/Downloads/RRO/build-26/RRO-8.0.1-Beta-OSX.pkg > /Users/chris/Downloads/RRO/build-26/RRO-8.0.1-Beta-OSX.pkg-build26.sha1`
 
