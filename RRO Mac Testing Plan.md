@@ -42,6 +42,12 @@ The hash will compute, make a note of it in the directory:
 e.g.  
 `shasum /Users/chris/Downloads/RRO/build-26/RRO-8.0.1-Beta-OSX.pkg > /Users/chris/Downloads/RRO/build-26/RRO-8.0.1-Beta-OSX.pkg-build26.sha1`
 
+Example output:
+```
+cat /Users/chris/Downloads/RRO/build-26/RRO-8.0.1-Beta-OSX.pkg-build26.sha1`
+6a20c162e4ecdcb4b63a1074f447db5189f57f39  /Users/chris/Downloads/RRO/build-26/RRO-8.0.1-Beta-OSX.pkg
+```
+
 ### Remove an R's on your system now:
 ```
 sudo rm -rf /Applications/Revolution\ R\ Open.app/
