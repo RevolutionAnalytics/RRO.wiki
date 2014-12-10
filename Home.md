@@ -19,6 +19,7 @@ http://mran.revolutionanalytics.com/news/
 
 * Revolution R Open.app uses Mac Accelerators for performance, instead of the intended MKL. (The command-line application R uses MKL as intended. Using RRO from RStudio also uses the MKL.) For this reason, the Revobase package isn't available when running Revolution R Open.app.
 * The installer is large on Mac. (This is because two R frameworks are installed: R.framework which uses Accelerators; and RRO.framework, which uses MKL.)
+* After installing R on top of Revolution R Open, the Revolution R Open banner message may still appear when starting R. (Uninstall RRO before installing R to avoid this problem.)
 
 <hr>
 ### Current RRO Release (8.0.0-beta)
