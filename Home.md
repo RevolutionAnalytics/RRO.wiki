@@ -11,9 +11,6 @@ The official documentation is hosted on [mran.revolutionanalytics.com](http://mr
 http://mran.revolutionanalytics.com/news/
 
 <hr>
-### Next RRO Release (8.0.2-beta)
-
-<hr>
 ### Current RRO Release (8.0.1-beta)
 + [8.0.1-beta GitHub release page](https://github.com/RevolutionAnalytics/RRO/releases/tag/v8.0.1-beta)
 
