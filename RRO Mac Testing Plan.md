@@ -27,7 +27,7 @@ Example:
 ```
 Note - the new Folder button is on the bottom left side of the pop up window in Chrome.
 
-After the .pkg installer download has completed move on the verifying the hash of the file.
+After the .pkg installer download has completed move on to verifying the hash of the file.
 
 ### Verify the hash of the installer
 
