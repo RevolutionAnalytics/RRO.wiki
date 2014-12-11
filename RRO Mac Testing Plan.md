@@ -48,6 +48,11 @@ cat /Users/chris/Downloads/RRO/build-26/RRO-8.0.1-Beta-OSX.pkg-build26.sha1
 6a20c162e4ecdcb4b63a1074f447db5189f57f39  /Users/chris/Downloads/RRO/build-26/RRO-8.0.1-Beta-OSX.pkg
 ```
 
+### Close R
+1. Check all Terminal windows and tabs for open R sessions.
+2. Close any Revolution R Open.app (GUI) sessions.
+
+
 ### Remove an R's on your system now:
 ```
 sudo rm -rf /Applications/Revolution\ R\ Open.app/
