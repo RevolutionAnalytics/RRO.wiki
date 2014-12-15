@@ -11,17 +11,12 @@ The official documentation is hosted on [mran.revolutionanalytics.com](http://mr
 http://mran.revolutionanalytics.com/news/
 
 <hr>
-### Current RRO Release (8.0.1-beta)
-+ [8.0.1-beta GitHub release page](https://github.com/RevolutionAnalytics/RRO/releases/tag/v8.0.1-beta)
+### Current RRO Release (8.0.1 beta)
++ Windows / Linux: [8.0.1-beta GitHub release page](https://github.com/RevolutionAnalytics/RRO/releases/tag/v8.0.1-beta)
++ Mac: [8.0.1-beta2 GitHub release page](https://github.com/RevolutionAnalytics/RRO/releases/tag/v8.0.1-beta2)
 
 
 <hr>
 ### Past RRO Releases
 + [8.0.0-beta GitHub release page](https://github.com/RevolutionAnalytics/RRO/releases/tag/8.0-Beta)
 
-<hr>
-### Get Involved
-
-<hr>
-- Link --> Deprecation Policy (TBD)
-- Link --> Contribution Standards (TBD)
