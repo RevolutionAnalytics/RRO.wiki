@@ -20,7 +20,7 @@ We recommend you use [brew](http://brew.sh/) to install the required components.
 # You can use a script like this to get the download pieces going quickly.
 # Please read the discussion for important notes.
 
-brew install gnu-tar cairo jpeg libtiff libpng Caskroom/cask/xquartz Caskroom/cask/java
+brew install wget gnu-tar cairo jpeg libtiff libpng Caskroom/cask/xquartz Caskroom/cask/java
 wget http://coudert.name/software/gfortran-4.8.2-Mavericks.dmg
 wget http://s.sudre.free.fr/Software/files/Packages.dmg
 
