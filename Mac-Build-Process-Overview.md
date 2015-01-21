@@ -59,7 +59,7 @@ Install this GFortran with the default options.
 
 ### Packages Build
 
-WHY THIS IS NEEDED?
+Packages Build creates a menu driven GUI installer to install RRO from and end user system.
 
 Home Page: http://s.sudre.free.fr/Software/Packages/about.html  
 Download Packages:  
