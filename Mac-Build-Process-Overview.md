@@ -12,6 +12,7 @@ Here's what you will need:
 * Packages Build
 * Java
 
+We recommend you use [brew](http://brew.sh/) to install the required components. (Some components will still need to be installed manually.) Full instructions are below, but if you already have brew installed you can just use the script below.
 
 ```
 #!/bin/bash
