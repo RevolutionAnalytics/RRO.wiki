@@ -1,6 +1,3 @@
-
-![alt RRO-Logo](http://mran.revolutionanalytics.com/assets/img/ClarkHead.png)
-
 **Welcome to the RRO development wiki!**
 
 This wiki is where we maintain living documents relevant to those who are interested in contributing code or feedback to RRO. 
