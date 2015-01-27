@@ -106,10 +106,11 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.25-b02, mixed mode)
 See brew install steps above for Java
 
 
-
-Important: You will need to use GNU tar to untar the R source!! (tar as found on Linux systems)
+The RRO repository already contains the R source for the current version of R that RRO uses.  This is located in the top level of the repo, in the `R-src directory`.  
+If you want to try building with a newer (or older) version of R, then be sure to use GNU tar for your extraction of the R source. (tar as found on Linux systems)
 e.g. `gtar` was previously installed by brew package `gnu-tar`.
 
+You do not have to run the command below if you are using the R-src that is found in the RRO repo:
 Check for correct symlinks in src directory:
 ```
 gtar xzf R-3.1.2.tar.gz
