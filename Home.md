@@ -1,10 +1,10 @@
-Windows [![Build Status](http://jenkins.deployr.co:8080/buildStatus/icon?job=RRO-windows-build-8.0.2.beta)](http://jenkins.deployr.co:8080/view/RRO/view/RRO-8.0.2.beta/job/RRO-windows-build-8.0.2.beta/)  
-Mac [![Build Status](http://jenkins.deployr.co:8080/buildStatus/icon?job=RRO-OSX-build-8.0.2.beta)](http://jenkins.deployr.co:8080/view/RRO/view/RRO-8.0.2.beta/job/RRO-OSX-build-8.0.2.beta/)  
-Ubuntu 14.04 [![Build Status](http://jenkins.deployr.co:8080/buildStatus/icon?job=RRO-ubuntu-14.04-build-8.0.2.beta)](http://jenkins.deployr.co:8080/view/RRO/view/RRO-8.0.2.beta/job/RRO-ubuntu-14.04-build-8.0.2.beta/)  
-Ubuntu 12.04 [![Build Status](http://jenkins.deployr.co:8080/buildStatus/icon?job=RRO-ubuntu-12.04-build-8.0.2.beta)](http://jenkins.deployr.co:8080/view/RRO/view/RRO-8.0.2.beta/job/RRO-ubuntu-12.04-build-8.0.2.beta/)  
-CentOS 7 [![Build Status](http://jenkins.deployr.co:8080/buildStatus/icon?job=RRO-centos-7.0-build-8.0.2.beta)](http://jenkins.deployr.co:8080/view/RRO/view/RRO-8.0.2.beta/job/RRO-centos-7.0-build-8.0.2.beta/)  
-CentOS 6 [![Build Status](http://jenkins.deployr.co:8080/buildStatus/icon?job=RRO-centos6-build-8.0.2.beta)](http://jenkins.deployr.co:8080/view/RRO/view/RRO-8.0.2.beta/job/RRO-centos6-build-8.0.2.beta/)  
-CentOS 5 [![Build Status](http://jenkins.deployr.co:8080/buildStatus/icon?job=RRO-centos5-build-8.0.2.beta)](http://jenkins.deployr.co:8080/view/RRO/view/RRO-8.0.2.beta/job/RRO-centos5-build-8.0.2.beta/)  
+[![Build Status](http://jenkins.deployr.co:8080/buildStatus/icon?job=RRO-windows-build-8.0.2.beta)](http://jenkins.deployr.co:8080/view/RRO/view/RRO-8.0.2.beta/job/RRO-windows-build-8.0.2.beta/)Windows  
+[![Build Status](http://jenkins.deployr.co:8080/buildStatus/icon?job=RRO-OSX-build-8.0.2.beta)](http://jenkins.deployr.co:8080/view/RRO/view/RRO-8.0.2.beta/job/RRO-OSX-build-8.0.2.beta/)Mac  
+[![Build Status](http://jenkins.deployr.co:8080/buildStatus/icon?job=RRO-ubuntu-14.04-build-8.0.2.beta)](http://jenkins.deployr.co:8080/view/RRO/view/RRO-8.0.2.beta/job/RRO-ubuntu-14.04-build-8.0.2.beta/)Ubuntu 14.04  
+[![Build Status](http://jenkins.deployr.co:8080/buildStatus/icon?job=RRO-ubuntu-12.04-build-8.0.2.beta)](http://jenkins.deployr.co:8080/view/RRO/view/RRO-8.0.2.beta/job/RRO-ubuntu-12.04-build-8.0.2.beta/)Ubuntu 12.04  
+[![Build Status](http://jenkins.deployr.co:8080/buildStatus/icon?job=RRO-centos-7.0-build-8.0.2.beta)](http://jenkins.deployr.co:8080/view/RRO/view/RRO-8.0.2.beta/job/RRO-centos-7.0-build-8.0.2.beta/)CentOS 7  
+[![Build Status](http://jenkins.deployr.co:8080/buildStatus/icon?job=RRO-centos6-build-8.0.2.beta)](http://jenkins.deployr.co:8080/view/RRO/view/RRO-8.0.2.beta/job/RRO-centos6-build-8.0.2.beta/)CentOS 6  
+[![Build Status](http://jenkins.deployr.co:8080/buildStatus/icon?job=RRO-centos5-build-8.0.2.beta)](http://jenkins.deployr.co:8080/view/RRO/view/RRO-8.0.2.beta/job/RRO-centos5-build-8.0.2.beta/)CentOS 5  
 
 **Welcome to the RRO development wiki!**
 
